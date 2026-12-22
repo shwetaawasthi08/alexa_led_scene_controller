@@ -1,0 +1,15 @@
+# Private credentials: never commit these
+credentials.h
+
+# Arduino build output
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
